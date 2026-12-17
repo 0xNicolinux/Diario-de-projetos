@@ -1,5 +1,7 @@
 # Diário de Projetos
 
+**[📓 Abrir o diário](https://0xnicolinux.github.io/Diario-de-projetos/)**
+
 Caderno digital interativo que reúne projetos desenvolvidos durante o curso no SENAI. Cada projeto é apresentado como um capítulo, com descrição, objetivo, curiosidades e acesso à experiência publicada.
 
 ## Funcionalidades

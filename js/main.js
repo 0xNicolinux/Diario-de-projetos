@@ -12,6 +12,7 @@ $("#games").innerHTML = G.map((g, i) => {
     <div class="shot"><img src="${esc(g.image)}" alt="${esc(g.alt)}" ${i ? 'loading="lazy"' : ""}></div>
     <div class="txt"><time datetime="${esc(g.date)}">${esc(g.when)}</time>
       <h2>${esc(g.name)}</h2><p class="hook">${esc(g.hook)}</p><p>${esc(g.text)}</p>
+      ${g.learned ? `<p class="learned"><strong>O que aprendi aqui</strong>${esc(g.learned)}</p>` : ""}
       <p class="stack">${esc(g.stack)}</p>
       <div class="acts">${play}<a href="${esc(g.repo)}" target="_blank" rel="noopener">Ver o código</a></div>
     </div>${evo}</div></section>`;

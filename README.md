@@ -2,7 +2,7 @@
 
 **[🎮 Ver a cronologia](https://0xnicolinux.github.io/Diario-de-projetos/)**
 
-Minha cronologia de criação de jogos, do primeiro ao mais recente. Todos rodam no navegador.
+Minha cronologia de criação de jogos. Fiz todos com IA; o que muda de um pro outro é o que eu estudei no caminho: técnicas, ferramentas e prompts melhores. Todos rodam no navegador.
 
 | Quando | Jogo | Jogar | Código |
 |---|---|---|---|

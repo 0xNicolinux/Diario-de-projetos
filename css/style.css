@@ -56,3 +56,5 @@ dialog::backdrop{background:#0b0914d9}
 .bar button,.bar a{font:500 .9rem Bricolage,system-ui,sans-serif;color:#fff;background:#ffffff17;border:0;border-radius:8px;padding:.4rem .75rem;text-decoration:none;cursor:pointer}
 #frame{flex:1;width:100%;border:0;background:#000}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+.learned{border-left:3px solid var(--ac);padding-left:1rem;line-height:1.45}
+.learned strong{display:block;color:var(--ac);font-weight:600}
